@@ -1,0 +1,131 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f9fafb;
+  color: #222;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.draft-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.header h1 {
+  color: #1e3a8a;
+  margin-bottom: 0.3rem;
+}
+
+.subtext {
+  color: #555;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  justify-content: center;
+  align-items: start;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;            
+}
+
+
+h2 {
+  text-align: center;
+  color: #1e40af;
+  margin-bottom: 1rem;
+}
+
+.player-list,
+.team-list {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.player-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding: 0.5rem 0;
+}
+
+.player-info {
+  font-size: 0.95rem;
+}
+
+.stats {
+  font-size: 0.8rem;
+  color: #666;
+  margin-top: 0.3rem;
+}
+
+.draft-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.draft-btn:hover {
+  background-color: #1e40af;
+}
+
+.remove-btn {
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.remove-btn:hover {
+  background-color: #991b1b;
+}
+
+.empty {
+  text-align: center;
+  color: #888;
+  margin-top: 1rem;
+}
+
+.notification {
+  margin-top: 1rem;
+  background: #e0e7ff;
+  color: #1e3a8a;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  box-shadow: none;
+}

@@ -1,0 +1,23 @@
+[
+  { "id": 1, "name": "Aaron Judge", "team": "NYY", "position": "OF", "avg": 0.286, "hr": 37, "rbi": 89 },
+  { "id": 2, "name": "Mookie Betts", "team": "LAD", "position": "OF", "avg": 0.309, "hr": 33, "rbi": 95 },
+  { "id": 3, "name": "Freddie Freeman", "team": "LAD", "position": "1B", "avg": 0.331, "hr": 26, "rbi": 102 },
+  { "id": 4, "name": "Juan Soto", "team": "NYM", "position": "OF", "avg": 0.285, "hr": 29, "rbi": 101 },
+  { "id": 5, "name": "Shohei Ohtani", "team": "LAD", "position": "DH", "avg": 0.304, "hr": 44, "rbi": 95 },
+  { "id": 6, "name": "Jose Ramirez", "team": "CLE", "position": "3B", "avg": 0.282, "hr": 27, "rbi": 94 },
+  { "id": 7, "name": "Rafael Devers", "team": "BOS", "position": "3B", "avg": 0.271, "hr": 34, "rbi": 98 },
+  { "id": 8, "name": "Fernando Tatis Jr.", "team": "SD", "position": "OF", "avg": 0.268, "hr": 28, "rbi": 80 },
+  { "id": 9, "name": "Bryce Harper", "team": "PHI", "position": "1B", "avg": 0.293, "hr": 27, "rbi": 84 },
+  { "id": 10, "name": "Ronald Acuña Jr.", "team": "ATL", "position": "OF", "avg": 0.337, "hr": 41, "rbi": 106 },
+  { "id": 11, "name": "Matt Olson", "team": "ATL", "position": "1B", "avg": 0.283, "hr": 54, "rbi": 139 },
+  { "id": 12, "name": "Yordan Alvarez", "team": "HOU", "position": "DH", "avg": 0.293, "hr": 37, "rbi": 112 },
+  { "id": 13, "name": "Corey Seager", "team": "TEX", "position": "SS", "avg": 0.327, "hr": 33, "rbi": 96 },
+  { "id": 14, "name": "Bobby Witt Jr.", "team": "KC", "position": "SS", "avg": 0.276, "hr": 30, "rbi": 96 },
+  { "id": 15, "name": "Pete Alonso", "team": "NYM", "position": "1B", "avg": 0.217, "hr": 46, "rbi": 118 },
+  { "id": 16, "name": "Adley Rutschman", "team": "BAL", "position": "C", "avg": 0.277, "hr": 20, "rbi": 80 },
+  { "id": 17, "name": "Paul Goldschmidt", "team": "STL", "position": "1B", "avg": 0.268, "hr": 25, "rbi": 82 },
+  { "id": 18, "name": "Francisco Lindor", "team": "NYM", "position": "SS", "avg": 0.254, "hr": 31, "rbi": 98 },
+  { "id": 19, "name": "Vladimir Guerrero Jr.", "team": "TOR", "position": "1B", "avg": 0.289, "hr": 35, "rbi": 112 },
+  { "id": 20, "name": "Spencer Strider", "team": "ATL", "position": "P", "avg": 0.000, "hr": 0, "rbi": 0 }
+]
+

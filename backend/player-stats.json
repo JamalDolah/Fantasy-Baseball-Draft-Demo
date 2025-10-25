@@ -1,0 +1,22 @@
+[
+  { "id": 1, "name": "Aaron Judge", "team": "NYY", "position": "OF", "ab": 24, "hits": 8, "hr": 3, "rbi": 7, "runs": 6, "sb": 1 },
+  { "id": 2, "name": "Mookie Betts", "team": "LAD", "position": "OF", "ab": 26, "hits": 10, "hr": 2, "rbi": 6, "runs": 8, "sb": 2 },
+  { "id": 3, "name": "Freddie Freeman", "team": "LAD", "position": "1B", "ab": 25, "hits": 9, "hr": 1, "rbi": 5, "runs": 5, "sb": 1 },
+  { "id": 4, "name": "Juan Soto", "team": "NYM", "position": "OF", "ab": 23, "hits": 7, "hr": 2, "rbi": 6, "runs": 7, "sb": 0 },
+  { "id": 5, "name": "Shohei Ohtani", "team": "LAD", "position": "DH", "ab": 22, "hits": 8, "hr": 3, "rbi": 8, "runs": 6, "sb": 1 },
+  { "id": 6, "name": "Jose Ramirez", "team": "CLE", "position": "3B", "ab": 25, "hits": 8, "hr": 2, "rbi": 6, "runs": 5, "sb": 2 },
+  { "id": 7, "name": "Rafael Devers", "team": "BOS", "position": "3B", "ab": 27, "hits": 9, "hr": 2, "rbi": 7, "runs": 4, "sb": 0 },
+  { "id": 8, "name": "Fernando Tatis Jr.", "team": "SD", "position": "OF", "ab": 25, "hits": 8, "hr": 1, "rbi": 4, "runs": 5, "sb": 2 },
+  { "id": 9, "name": "Bryce Harper", "team": "PHI", "position": "1B", "ab": 24, "hits": 7, "hr": 2, "rbi": 5, "runs": 5, "sb": 1 },
+  { "id": 10, "name": "Ronald Acuña Jr.", "team": "ATL", "position": "OF", "ab": 26, "hits": 11, "hr": 2, "rbi": 4, "runs": 9, "sb": 4 },
+  { "id": 11, "name": "Matt Olson", "team": "ATL", "position": "1B", "ab": 25, "hits": 7, "hr": 3, "rbi": 9, "runs": 5, "sb": 0 },
+  { "id": 12, "name": "Yordan Alvarez", "team": "HOU", "position": "DH", "ab": 24, "hits": 8, "hr": 2, "rbi": 8, "runs": 6, "sb": 0 },
+  { "id": 13, "name": "Corey Seager", "team": "TEX", "position": "SS", "ab": 23, "hits": 9, "hr": 1, "rbi": 4, "runs": 5, "sb": 0 },
+  { "id": 14, "name": "Bobby Witt Jr.", "team": "KC", "position": "SS", "ab": 25, "hits": 8, "hr": 2, "rbi": 6, "runs": 7, "sb": 3 },
+  { "id": 15, "name": "Pete Alonso", "team": "NYM", "position": "1B", "ab": 24, "hits": 6, "hr": 3, "rbi": 8, "runs": 4, "sb": 0 },
+  { "id": 16, "name": "Adley Rutschman", "team": "BAL", "position": "C", "ab": 21, "hits": 7, "hr": 1, "rbi": 4, "runs": 3, "sb": 0 },
+  { "id": 17, "name": "Paul Goldschmidt", "team": "STL", "position": "1B", "ab": 24, "hits": 7, "hr": 1, "rbi": 5, "runs": 4, "sb": 1 },
+  { "id": 18, "name": "Francisco Lindor", "team": "NYM", "position": "SS", "ab": 25, "hits": 7, "hr": 2, "rbi": 5, "runs": 6, "sb": 2 },
+  { "id": 19, "name": "Vladimir Guerrero Jr.", "team": "TOR", "position": "1B", "ab": 25, "hits": 8, "hr": 2, "rbi": 7, "runs": 4, "sb": 0 },
+  { "id": 20, "name": "Spencer Strider", "team": "ATL", "position": "P", "ip": 13.0, "er": 3, "so": 17, "bb": 2, "wins": 1 }
+]
